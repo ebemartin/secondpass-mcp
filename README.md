@@ -4,6 +4,9 @@ An MCP server that lets any agent run the SecondPass verification check as a
 tool. It runs locally, shells out to the installed `secondpass` CLI, and returns
 the real output and exit code. No code leaves the machine.
 
+Site: https://secondpass.dev
+Verification pages: https://secondpass-skill.pages.dev/verify/
+
 ## Tools
 
 | Tool | What it does |

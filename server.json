@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ebemartin/secondpass",
+  "title": "SecondPass",
+  "description": "Verify an agent's change before commit: tests, CI, secrets, scope, imports.",
+  "repository": {
+    "url": "https://github.com/ebemartin/secondpass-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/ebemartin/secondpass-mcp/releases/download/v0.1.0/secondpass-mcp.mcpb",
+      "fileSha256": "6e4c8447c4c3a08d813cb3873c36954ac026bd73ff8817b28d91c39812d79bf6",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
