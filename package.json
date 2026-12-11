@@ -1,0 +1,37 @@
+{
+  "name": "secondpass-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for SecondPass: run the verification check from any agent.",
+  "type": "module",
+  "bin": {
+    "secondpass-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ebemartin/secondpass-mcp"
+  },
+  "keywords": [
+    "mcp",
+    "secondpass",
+    "code-review",
+    "verification",
+    "testing",
+    "agents"
+  ],
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0"
+  }
+}
