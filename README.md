@@ -5,7 +5,7 @@ tool. It runs locally, shells out to the installed `secondpass` CLI, and returns
 the real output and exit code. No code leaves the machine.
 
 Site: https://secondpass.dev
-Verification pages: https://secondpass-skill.pages.dev/verify/
+Free skills: https://secondpass.dev/skills
 
 ## Tools
 
